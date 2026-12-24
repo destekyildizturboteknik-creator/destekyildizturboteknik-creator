@@ -120,14 +120,17 @@ section {padding:95px 24px}
 
 .grid {
   display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
+  grid-template-columns:repeat(2,1fr);
+  gap:28px;
 }
 .service {
   background:var(--panel);
   border:1px solid var(--line);
-  padding:30px;
-  min-height:220px;
+  padding:40px;
+  min-height:260px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
   transition:.25s;
 }
 .service:hover {
