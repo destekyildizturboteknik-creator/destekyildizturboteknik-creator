@@ -43,10 +43,12 @@ nav {
   justify-content:space-between;
   gap:20px;
 }
-.logo {
-  font-size:21px;
-  font-weight:800;
-  letter-spacing:1px;
+.logo img {
+  height: 55px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+  display: block;
 }
 .logo span {color:var(--accent)}
 .navlinks {
@@ -251,7 +253,9 @@ footer {
 
 <header>
 <nav>
- <a class="logo" href="#">YILDIZ <span>TURBO</span></a>
+ <a class="logo" href="#">
+  <img src="https://img-kariyer.mncdn.com/mnpadding/1200/630/FFFFFF/UploadFiles/Clients/SquareLogo/245/456245_338793.jpeg" alt="Yıldız Turbo Logo">
+</a>
 
   <div class="navlinks">
     <a href="#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
