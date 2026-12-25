@@ -1,4 +1,13 @@
 
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yıldız Turbo Bakım Onarım - Marine Turbocharger Maintenance, Repair and Spare Parts.">
+<title>Yıldız Turbo Bakım Onarım | Marine Turbocharger Services</title>
+
+<style>
 :root {
   --bg:#0B1724;
   --panel:#172B3E;
@@ -141,64 +150,6 @@ section {padding:95px 24px}
 
 .section-head p,.muted {color:var(--muted)}
 
-/* HİZMETLER */
-
-#services {
-  background:#0D1C2B;
-}
-
-#services .section-head h2 {
-  color:#F3F6FA;
-}
-
-#services .section-head p {
-  color:#B7C4D0;
-}
-
-#services .eyebrow {
-  color:var(--highlight);
-}
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:28px;
-}
-
-.service {
-  background:#172B3E;
-  border:1px solid #30475B;
-  padding:40px;
-  min-height:260px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  transition:.25s;
-}
-
-.service:hover {
-  border-color:var(--highlight);
-  transform:translateY(-4px);
-  background:#1D354A;
-}
-
-.service .num {
-  color:#C47A7A;
-  font-size:13px;
-  letter-spacing:2px;
-}
-
-.service h3 {
-  font-size:21px;
-  margin:20px 0 12px;
-  color:#F3F6FA;
-}
-
-.service p {
-  color:#B7C4D0;
-  font-size:15px;
-}
-
 /* HAKKIMIZDA */
 
 .about {
@@ -236,7 +187,7 @@ section {padding:95px 24px}
   color:var(--highlight);
 }
 
-/* REFERANSLAR / FİRMALAR */
+/* BİRLİKTE ÇALIŞTIĞIMIZ FİRMALAR */
 
 .references {
   background:#F4F7FA;
@@ -296,6 +247,64 @@ section {padding:95px 24px}
 @keyframes logoScroll {
   from {transform:translateX(0)}
   to {transform:translateX(-50%)}
+}
+
+/* HİZMETLERİMİZ */
+
+#services {
+  background:#0D1C2B;
+}
+
+#services .section-head h2 {
+  color:#F3F6FA;
+}
+
+#services .section-head p {
+  color:#B7C4D0;
+}
+
+#services .eyebrow {
+  color:var(--highlight);
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:28px;
+}
+
+.service {
+  background:#172B3E;
+  border:1px solid #30475B;
+  padding:40px;
+  min-height:260px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  transition:.25s;
+}
+
+.service:hover {
+  border-color:var(--highlight);
+  transform:translateY(-4px);
+  background:#1D354A;
+}
+
+.service .num {
+  color:#C47A7A;
+  font-size:13px;
+  letter-spacing:2px;
+}
+
+.service h3 {
+  font-size:21px;
+  margin:20px 0 12px;
+  color:#F3F6FA;
+}
+
+.service p {
+  color:#B7C4D0;
+  font-size:15px;
 }
 
 /* İLETİŞİM */
@@ -358,7 +367,7 @@ footer {
   flex-wrap:wrap;
 }
 
-/* MOBİL */
+/* MOBİL UYUMLULUK */
 
 @media(max-width:800px) {
   .navlinks {gap:12px}
@@ -369,4 +378,279 @@ footer {
   .logo-item {width:145px;height:80px;font-size:19px}
   .references .eyebrow {font-size:19px}
 }
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a class="logo" href="#">
+  <img src="logo.png" alt="Yıldız Turbo Logo">
+</a>
+
+<div class="navlinks">
+  <a href="#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+  <a href="#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
+  <a href="#services" data-tr="Hizmetlerimiz" data-en="Services">Hizmetlerimiz</a>
+  <a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
+  <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
+</div>
+</nav>
+</header>
+
+<main>
+
+<!-- ANA SAYFA -->
+
+<section class="hero" id="home">
+<div class="hero-inner">
+
+  <div class="eyebrow"
+  data-tr="DENİZCİLİK • MÜHENDİSLİK • TEKNİK SERVİS"
+  data-en="MARINE • ENGINEERING • TECHNICAL SERVICE">
+  DENİZCİLİK • MÜHENDİSLİK • TEKNİK SERVİS
+  </div>
+
+  <h1
+  data-tr="Marine Turbocharger Solutions"
+  data-en="Marine Turbocharger Solutions">
+  Marine Turbocharger Solutions
+  </h1>
+
+  <p
+  data-tr="Yıldız Turbo Bakım Onarım olarak gemi turboşarj sistemleri için bakım, onarım, revizyon ve yedek parça çözümleri sunuyoruz."
+  data-en="Yıldız Turbo Maintenance & Repair provides maintenance, repair, overhaul and spare parts solutions for marine turbocharger systems.">
+  Yıldız Turbo Bakım Onarım olarak gemi turboşarj sistemleri için bakım, onarım, revizyon ve yedek parça çözümleri sunuyoruz.
+  </p>
+
+  <a class="btn" href="#contact"
+  data-tr="BİZİMLE İLETİŞİME GEÇİN"
+  data-en="GET IN TOUCH">
+  BİZİMLE İLETİŞİME GEÇİN
+  </a>
+
+</div>
+</section>
+
+<!-- HAKKIMIZDA -->
+
+<section id="about" class="about">
+<div class="container about-grid">
+
+  <div class="about-visual"></div>
+
+  <div>
+    <div class="eyebrow"
+    data-tr="HAKKIMIZDA"
+    data-en="ABOUT US">HAKKIMIZDA</div>
+
+    <h2
+    data-tr="Teknik uzmanlık. Güvenilir çözümler."
+    data-en="Technical expertise. Reliable solutions.">
+    Teknik uzmanlık. Güvenilir çözümler.
+    </h2>
+
+    <p
+    data-tr="Yıldız Turbo Bakım Onarım olarak denizcilik sektöründe kullanılan turboşarj sistemlerine yönelik teknik servis, bakım ve onarım çözümleri sunuyoruz."
+    data-en="Yıldız Turbo Maintenance & Repair provides technical service, maintenance and repair solutions for turbocharger systems used in the marine industry.">
+    Yıldız Turbo Bakım Onarım olarak denizcilik sektöründe kullanılan turboşarj sistemlerine yönelik teknik servis, bakım ve onarım çözümleri sunuyoruz.
+    </p>
+
+    <p
+    data-tr="Amacımız, teknik ihtiyaçlara doğru çözümler sunarak ekipmanların güvenilir ve verimli çalışmasına katkıda bulunmaktır."
+    data-en="Our aim is to support reliable and efficient equipment operation through accurate technical solutions.">
+    Amacımız, teknik ihtiyaçlara doğru çözümler sunarak ekipmanların güvenilir ve verimli çalışmasına katkıda bulunmaktır.
+    </p>
+  </div>
+
+</div>
+</section>
+
+<!-- BİRLİKTE ÇALIŞTIĞIMIZ FİRMALAR -->
+
+<section class="references" id="references">
+<div class="container">
+
+  <div class="section-head">
+    <div class="eyebrow"
+    data-tr="Birlikte Çalıştığımız Firmalar"
+    data-en="Our Clients & Partners">
+    Birlikte Çalıştığımız Firmalar
+    </div>
+  </div>
+
+  <div class="logo-slider">
+    <div class="logo-track">
+
+      <div class="logo-item">MAN</div>
+      <div class="logo-item">WÄRTSILÄ</div>
+      <div class="logo-item">ABB</div>
+      <div class="logo-item">MITSUBISHI</div>
+      <div class="logo-item">KAWASAKI</div>
+      <div class="logo-item">YANMAR</div>
+
+      <div class="logo-item">MAN</div>
+      <div class="logo-item">WÄRTSILÄ</div>
+      <div class="logo-item">ABB</div>
+      <div class="logo-item">MITSUBISHI</div>
+      <div class="logo-item">KAWASAKI</div>
+      <div class="logo-item">YANMAR</div>
+
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- HİZMETLERİMİZ -->
+
+<section id="services">
+<div class="container">
+
+  <div class="section-head">
+    <div class="eyebrow"
+    data-tr="HİZMETLERİMİZ"
+    data-en="OUR SERVICES">HİZMETLERİMİZ</div>
+
+    <h2
+    data-tr="Turboşarj servis çözümleri"
+    data-en="Turbocharger service solutions">
+    Turboşarj servis çözümleri
+    </h2>
+
+    <p
+    data-tr="Gemi turboşarj sistemlerinin ihtiyaçlarına yönelik teknik hizmetler."
+    data-en="Technical services tailored to the needs of marine turbocharger systems.">
+    Gemi turboşarj sistemlerinin ihtiyaçlarına yönelik teknik hizmetler.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <div class="service">
+      <div class="num">01 / SERVICE</div>
+      <h3 data-tr="Bakım ve Onarım" data-en="Maintenance & Repair">Bakım ve Onarım</h3>
+      <p data-tr="Turboşarj ekipmanlarının kontrolü, teknik incelemesi, bakım, onarım ve revizyon işlemleri."
+      data-en="Inspection, technical assessment, maintenance, repair and overhaul of turbocharger equipment.">
+      Turboşarj ekipmanlarının kontrolü, teknik incelemesi, bakım, onarım ve revizyon işlemleri.</p>
+    </div>
+
+    <div class="service">
+      <div class="num">02 / SPARE PARTS</div>
+      <h3 data-tr="Yedek Parça" data-en="Spare Parts">Yedek Parça</h3>
+      <p data-tr="Turboşarj sistemleri için yedek parça ve bakım seti çözümleri."
+      data-en="Spare parts and maintenance kit solutions for turbocharger systems.">
+      Turboşarj sistemleri için yedek parça ve bakım seti çözümleri.</p>
+    </div>
+
+    <div class="service">
+      <div class="num">03 / ON-BOARD</div>
+      <h3 data-tr="Gemi Üzeri Servis" data-en="On-board Service">Gemi Üzeri Servis</h3>
+      <p data-tr="Uygun kapsam ve koşullarda gemi üzerinde teknik servis hizmetleri."
+      data-en="On-board technical service subject to scope and operational conditions.">
+      Uygun kapsam ve koşullarda gemi üzerinde teknik servis hizmetleri.</p>
+    </div>
+
+    <div class="service">
+      <div class="num">04 / SUPPORT</div>
+      <h3 data-tr="Teknik Destek" data-en="Technical Support">Teknik Destek</h3>
+      <p data-tr="Turboşarj sistemleriyle ilgili teknik ihtiyaçlara yönelik destek."
+      data-en="Support for technical requirements related to turbocharger systems.">
+      Turboşarj sistemleriyle ilgili teknik ihtiyaçlara yönelik destek.</p>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- İLETİŞİM -->
+
+<section id="contact" class="about">
+<div class="container">
+
+  <div class="section-head">
+    <div class="eyebrow"
+    data-tr="İLETİŞİM"
+    data-en="CONTACT">İLETİŞİM</div>
+
+    <h2
+    data-tr="Projeniz hakkında konuşalım."
+    data-en="Let's discuss your requirements.">
+    Projeniz hakkında konuşalım.
+    </h2>
+
+    <p
+    data-tr="Servis, bakım veya yedek parça talepleriniz için bizimle iletişime geçin."
+    data-en="Contact us for service, maintenance or spare parts inquiries.">
+    Servis, bakım veya yedek parça talepleriniz için bizimle iletişime geçin.
+    </p>
+  </div>
+
+  <div class="contact-grid">
+
+    <div class="contact-box">
+      <h3>Yıldız Turbo Bakım Onarım</h3>
+      <p>Email: info@yildizturbocharging.com</p>
+      <p>Phone: +90 530 575 79</p>
+      <p>Web: yildizturbocharging.com</p>
+    </div>
+
+    <div class="contact-box">
+      <h3 data-tr="Teklif ve Bilgi Talepleri"
+      data-en="Inquiries & Quotations">
+      Teklif ve Bilgi Talepleri</h3>
+
+      <p
+      data-tr="İhtiyaçlarınızı ve teknik taleplerinizi bize e-posta yoluyla iletebilirsiniz."
+      data-en="You can send your requirements and technical inquiries to us by email.">
+      İhtiyaçlarınızı ve teknik taleplerinizi bize e-posta yoluyla iletebilirsiniz.
+      </p>
+
+      <a class="btn" href="mailto:info@yildizturbocharging.com"
+      data-tr="E-POSTA GÖNDER"
+      data-en="SEND EMAIL">
+      E-POSTA GÖNDER
+      </a>
+    </div>
+
+  </div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="footer-inner">
+  <span>© <span id="year"></span> Yıldız Turbo Bakım Onarım</span>
+  <span data-tr="Tüm hakları saklıdır."
+  data-en="All rights reserved.">
+  Tüm hakları saklıdır.</span>
+</div>
+</footer>
+
+<script>
+let currentLang = "tr";
+
+function toggleLang() {
+  currentLang = currentLang === "tr" ? "en" : "tr";
+
+  document.documentElement.lang = currentLang;
+
+  document.querySelectorAll("[data-tr]").forEach(el => {
+    el.textContent = el.getAttribute("data-" + currentLang);
+  });
+
+  document.getElementById("langBtn").textContent =
+    currentLang === "tr" ? "EN" : "TR";
+}
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
 
