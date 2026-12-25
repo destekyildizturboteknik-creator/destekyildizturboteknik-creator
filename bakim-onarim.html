@@ -15,7 +15,7 @@
   --muted:#AAB8C6;
   --accent:#7896AD;
   --highlight:#B85C5C;
-  --line:#304457;
+  --line:#D5DFE7;
 }
 
 * {
@@ -95,7 +95,7 @@ header {
 /* HERO */
 .hero {
   background:linear-gradient(120deg,#0B1724,#163B5C);
-  min-height:430px;
+  min-height:350px;
   display:flex;
   align-items:center;
   position:relative;
@@ -105,45 +105,44 @@ header {
 .hero::after {
   content:"";
   position:absolute;
-  width:480px;
-  height:480px;
+  width:430px;
+  height:430px;
   border:1px solid #ffffff18;
   border-radius:50%;
   right:8%;
-  top:-120px;
+  top:-170px;
 }
 
 .hero-inner {
   max-width:1180px;
   width:100%;
   margin:auto;
-  padding:75px 24px;
-  display:grid;
-  grid-template-columns:1.4fr 0.8fr;
-  align-items:center;
-  gap:60px;
+  padding:65px 24px;
   position:relative;
   z-index:1;
 }
 
-.eyebrow {
-  color:var(--highlight);
+.hero-content {
+  max-width:760px;
+}
+
+.hero .eyebrow {
+  color:#C47A7A;
   font-size:13px;
   font-weight:bold;
   letter-spacing:2px;
-  margin-bottom:14px;
+  margin-bottom:18px;
 }
 
 .hero h1 {
-  font-size:clamp(36px,4.5vw,58px);
-  max-width:650px;
-  line-height:1.12;
-  margin:20px 0;
+  font-size:clamp(36px,4.5vw,55px);
+  line-height:1.13;
+  margin-bottom:20px;
   color:#F3F6FA;
 }
 
 .hero p {
-  max-width:600px;
+  max-width:650px;
   color:#C5D1DC;
   font-size:17px;
   margin-bottom:28px;
@@ -166,36 +165,10 @@ header {
   transform:translateY(-2px);
 }
 
-.hero-side {
-  display:flex;
-  flex-direction:column;
-  gap:12px;
-}
-
-.hero-feature {
-  background:#ffffff0D;
-  border:1px solid #ffffff25;
-  border-left:3px solid #B85C5C;
-  padding:18px 22px;
-  color:#F3F6FA;
-  font-size:16px;
-  font-weight:bold;
-  backdrop-filter:blur(5px);
-}
-
-.hero-feature span {
-  display:block;
-  font-size:11px;
-  letter-spacing:2px;
-  color:#AAB8C6;
-  margin-bottom:5px;
-  font-weight:normal;
-}
-
 /* INTRO */
 .intro {
-  padding:90px 24px;
-  background:#FFFFFF;
+  padding:85px 24px;
+  background:#EAF0F4;
 }
 
 .intro-grid {
@@ -205,6 +178,14 @@ header {
   grid-template-columns:1fr 1fr;
   gap:65px;
   align-items:center;
+}
+
+.eyebrow {
+  color:var(--highlight);
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:14px;
 }
 
 .intro h2 {
@@ -229,9 +210,9 @@ header {
 
 /* SERVICES */
 .services {
-  background:var(--bg);
+  background:#FFFFFF;
   padding:85px 24px;
-  color:white;
+  color:#26384A;
 }
 
 .section-head {
@@ -243,13 +224,16 @@ header {
 .section-head h2 {
   font-size:34px;
   margin-bottom:12px;
+  color:var(--bg);
 }
 
 .section-head p {
-  color:var(--muted);
+  color:#718091;
 }
 
-.section-head .eyebrow { color:#C47A7A; }
+.section-head .eyebrow {
+  color:var(--highlight);
+}
 
 .detail-grid {
   max-width:1180px;
@@ -260,16 +244,18 @@ header {
 }
 
 .detail-card {
-  background:var(--panel);
-  border:1px solid var(--line);
-  padding:30px 25px;
+  background:#F4F7FA;
+  border:1px solid #DCE5EC;
+  border-top:3px solid #7896AD;
+  padding:28px 25px;
   min-height:190px;
   transition:.3s;
 }
 
 .detail-card:hover {
   transform:translateY(-5px);
-  border-color:var(--highlight);
+  border-top-color:var(--highlight);
+  box-shadow:0 10px 25px #0B172410;
 }
 
 .detail-number {
@@ -281,20 +267,21 @@ header {
 }
 
 .detail-card h3 {
-  color:white;
+  color:var(--bg);
   font-size:19px;
   margin-bottom:12px;
 }
 
 .detail-card p {
-  color:var(--muted);
+  color:#657586;
   font-size:14px;
 }
 
 /* APPROACH */
 .approach {
   padding:85px 24px;
-  background:#F4F7FA;
+  background:#0B1724;
+  color:white;
 }
 
 .approach-inner {
@@ -303,22 +290,30 @@ header {
   text-align:center;
 }
 
+.approach .eyebrow {
+  color:#C47A7A;
+}
+
 .approach h2 {
-  color:var(--bg);
+  color:#F3F6FA;
   font-size:32px;
   margin-bottom:20px;
 }
 
 .approach p {
-  color:#657586;
+  color:#B7C4D0;
   font-size:16px;
 }
 
 /* CONTACT */
 .contact {
-  background:#FFFFFF;
+  background:#DCE6ED;
   padding:75px 24px;
   text-align:center;
+}
+
+.contact .eyebrow {
+  color:var(--highlight);
 }
 
 .contact h2 {
@@ -335,8 +330,9 @@ header {
 /* CLIENT STRIP */
 .client-strip {
   background:#F4F7FA;
-  padding:65px 24px;
+  padding:60px 24px 70px;
   overflow:hidden;
+  border-top:1px solid #DCE5EC;
 }
 
 .client-strip .section-head {
@@ -380,7 +376,9 @@ header {
   letter-spacing:1px;
 }
 
-.client-track:hover { animation-play-state:paused; }
+.client-track:hover {
+  animation-play-state:paused;
+}
 
 @keyframes clientScroll {
   from {transform:translateX(0)}
@@ -396,6 +394,7 @@ footer {
   font-size:13px;
 }
 
+/* MOBILE */
 @media(max-width:800px) {
   .nav {
     flex-direction:column;
@@ -408,8 +407,11 @@ footer {
   }
 
   .hero-inner {
-    grid-template-columns:1fr;
-    gap:30px;
+    padding:55px 24px;
+  }
+
+  .hero h1 {
+    font-size:38px;
   }
 
   .intro-grid {
@@ -421,9 +423,13 @@ footer {
     grid-template-columns:1fr;
   }
 
-  .hero h1 { font-size:38px; }
+  .intro-image {
+    height:280px;
+  }
 
-  .client-strip .eyebrow { font-size:19px; }
+  .client-strip .eyebrow {
+    font-size:19px;
+  }
 
   .client-logo {
     width:145px;
@@ -437,19 +443,19 @@ footer {
 <body>
 
 <header>
-  <nav class="nav">
-    <a href="index.html" class="logo">
-      <img src="logo.png" alt="Yıldız Turbo Logo">
-    </a>
+<nav class="nav">
+  <a href="index.html" class="logo">
+    <img src="logo.png" alt="Yıldız Turbo Logo">
+  </a>
 
-    <div class="nav-links">
-      <a href="index.html#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
-      <a href="index.html#about" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</a>
-      <a href="index.html#services" data-tr="Hizmetlerimiz" data-en="Services">Hizmetlerimiz</a>
-      <a href="index.html#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
-      <button class="lang-btn" onclick="toggleLanguage()">EN</button>
-    </div>
-  </nav>
+  <div class="nav-links">
+    <a href="index.html#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+    <a href="index.html#about" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</a>
+    <a href="index.html#services" data-tr="Hizmetlerimiz" data-en="Services">Hizmetlerimiz</a>
+    <a href="index.html#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
+    <button class="lang-btn" onclick="toggleLanguage()">EN</button>
+  </div>
+</nav>
 </header>
 
 <main>
@@ -457,7 +463,7 @@ footer {
 <!-- HERO -->
 <section class="hero">
 <div class="hero-inner">
-  <div>
+  <div class="hero-content">
     <div class="eyebrow"
     data-tr="YILDIZ TURBO • BAKIM VE ONARIM"
     data-en="YILDIZ TURBO • MAINTENANCE & REPAIR">
@@ -476,28 +482,11 @@ footer {
     Denizcilik sektörüne yönelik profesyonel turboşarj bakım, onarım ve revizyon hizmetleri.
     </p>
 
-    <a class="btn" href="index.html#contact"
-    data-tr="BİZİMLE İLETİŞİME GEÇİN"
-    data-en="GET IN TOUCH">
-    BİZİMLE İLETİŞİME GEÇİN
+    <a class="btn" href="#services"
+    data-tr="HİZMETLERİMİZİ KEŞFEDİN"
+    data-en="EXPLORE OUR SERVICES">
+    HİZMETLERİMİZİ KEŞFEDİN
     </a>
-  </div>
-
-  <div class="hero-side">
-    <div class="hero-feature">
-      <span>01 / INSPECTION</span>
-      <div data-tr="Teknik İnceleme" data-en="Technical Inspection">Teknik İnceleme</div>
-    </div>
-
-    <div class="hero-feature">
-      <span>02 / MAINTENANCE</span>
-      <div data-tr="Bakım ve Temizlik" data-en="Maintenance & Cleaning">Bakım ve Temizlik</div>
-    </div>
-
-    <div class="hero-feature">
-      <span>03 / REPAIR</span>
-      <div data-tr="Onarım ve Revizyon" data-en="Repair & Overhaul">Onarım ve Revizyon</div>
-    </div>
   </div>
 </div>
 </section>
@@ -538,7 +527,7 @@ footer {
 </section>
 
 <!-- SERVICES -->
-<section class="services">
+<section class="services" id="services">
 <div class="section-head">
   <div class="eyebrow"
   data-tr="HİZMET KAPSAMIMIZ"
@@ -641,11 +630,11 @@ footer {
 </section>
 
 <!-- CONTACT -->
-<section class="contact">
+<section class="contact" id="contact">
   <div class="eyebrow"
-  data-tr="BİZİMLE İLETİŞİME GEÇİN"
-  data-en="CONTACT US">
-  BİZİMLE İLETİŞİME GEÇİN
+  data-tr="SERVİS VE TEKLİF TALEPLERİ"
+  data-en="SERVICE & QUOTATION REQUESTS">
+  SERVİS VE TEKLİF TALEPLERİ
   </div>
 
   <h2
@@ -655,19 +644,19 @@ footer {
   </h2>
 
   <p
-  data-tr="Bakım ve onarım ihtiyaçlarınız için bizimle iletişime geçebilirsiniz."
-  data-en="You can contact us for your maintenance and repair requirements.">
-  Bakım ve onarım ihtiyaçlarınız için bizimle iletişime geçebilirsiniz.
+  data-tr="Bakım ve onarım ihtiyaçlarınız için bize ulaşabilirsiniz."
+  data-en="Get in touch with us for your maintenance and repair requirements.">
+  Bakım ve onarım ihtiyaçlarınız için bize ulaşabilirsiniz.
   </p>
 
   <a class="btn" href="index.html#contact"
-  data-tr="İLETİŞİM"
-  data-en="CONTACT">
-  İLETİŞİM
+  data-tr="TEKLİF TALEP ET"
+  data-en="REQUEST A QUOTATION">
+  TEKLİF TALEP ET
   </a>
 </section>
 
-<!-- BİRLİKTE ÇALIŞTIĞIMIZ FİRMALAR -->
+<!-- CLIENT STRIP -->
 <section class="client-strip">
 <div class="container">
   <div class="section-head">
