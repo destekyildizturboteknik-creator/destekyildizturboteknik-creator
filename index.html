@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -16,14 +17,17 @@
   --highlight:#B85C5C;
   --line:#263447;
 }
+
 * {box-sizing:border-box;margin:0;padding:0}
 html {scroll-behavior:smooth}
+
 body {
   font-family:Arial,Helvetica,sans-serif;
   background:var(--bg);
   color:var(--text);
   line-height:1.6;
 }
+
 a {color:inherit;text-decoration:none}
 
 header {
@@ -34,6 +38,7 @@ header {
   border-bottom:1px solid var(--line);
   backdrop-filter:blur(12px);
 }
+
 nav {
   max-width:1180px;
   margin:auto;
@@ -43,19 +48,21 @@ nav {
   justify-content:space-between;
   gap:20px;
 }
+
 .logo {
-  display: flex;
-  align-items: center;
+  display:flex;
+  align-items:center;
 }
 
 .logo img {
-  width: 165px;
-  height: 70px;
-  object-fit: contain;
-  display: block;
+  width:165px;
+  height:70px;
+  object-fit:contain;
+  display:block;
 }
-}
+
 .logo span {color:var(--accent)}
+
 .navlinks {
   display:flex;
   align-items:center;
@@ -63,7 +70,9 @@ nav {
   font-size:14px;
   color:#26384A;
 }
+
 .navlinks a:hover {color:var(--accent)}
+
 .lang {
   border:1px solid var(--accent);
   background:transparent;
@@ -73,6 +82,7 @@ nav {
   cursor:pointer;
   font-weight:bold;
 }
+
 .hero {
   min-height:660px;
   display:flex;
@@ -81,12 +91,14 @@ nav {
   linear-gradient(90deg,#163b5ce8 5%,#163b5c99 45%,#163b5c20),
   url('https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2000&q=85') center/cover;
 }
+
 .hero-inner {
   max-width:1180px;
   width:100%;
   margin:auto;
   padding:100px 24px;
 }
+
 .eyebrow {
   color:var(--accent);
   font-size:13px;
@@ -94,17 +106,20 @@ nav {
   font-weight:bold;
   text-transform:uppercase;
 }
+
 h1 {
   font-size:clamp(42px,6vw,76px);
   line-height:1.08;
   max-width:760px;
   margin:22px 0;
 }
+
 .hero p {
   max-width:600px;
   color:var(--muted);
   font-size:18px;
 }
+
 .btn {
   display:inline-block;
   margin-top:30px;
@@ -114,15 +129,23 @@ h1 {
   font-weight:bold;
   border-radius:3px;
 }
+
 .btn:hover {background:#e7b45f}
 
 section {padding:95px 24px}
+
 .container {max-width:1180px;margin:auto}
-.section-head {max-width:700px;margin-bottom:45px}
+
+.section-head {
+  max-width:700px;
+  margin-bottom:45px;
+}
+
 .section-head h2 {
   font-size:clamp(30px,4vw,44px);
   margin:12px 0;
 }
+
 .section-head p,.muted {color:var(--muted)}
 
 .grid {
@@ -130,6 +153,7 @@ section {padding:95px 24px}
   grid-template-columns:repeat(2,1fr);
   gap:28px;
 }
+
 .service {
   background:var(--panel);
   border:1px solid var(--line);
@@ -140,25 +164,30 @@ section {padding:95px 24px}
   justify-content:center;
   transition:.25s;
 }
+
 .service:hover {
   border-color:var(--accent);
   transform:translateY(-4px);
 }
+
 .service .num {
   color:var(--accent);
   font-size:13px;
   letter-spacing:2px;
 }
+
 .service h3 {font-size:21px;margin:20px 0 12px}
 .service p {color:var(--muted);font-size:15px}
 
 .about {background:#EAF1F6}
+
 .about-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:60px;
   align-items:center;
 }
+
 .about-visual {
   min-height:390px;
   background:
@@ -166,10 +195,12 @@ section {padding:95px 24px}
   url('https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1100&q=85') center/cover;
   border:1px solid var(--line);
 }
+
 .about h2 {
   font-size:clamp(30px,4vw,44px);
   margin:12px 0 22px;
 }
+
 .about p {color:var(--muted);margin-bottom:15px}
 
 .contact-grid {
@@ -177,11 +208,13 @@ section {padding:95px 24px}
   grid-template-columns:1fr 1fr;
   gap:40px;
 }
+
 .contact-box {
   background:var(--panel);
   border:1px solid var(--line);
   padding:30px;
 }
+
 .contact-box h3 {margin-bottom:15px}
 .contact-box p {color:var(--muted);margin:8px 0}
 
@@ -191,6 +224,7 @@ footer {
   color:var(--muted);
   font-size:13px;
 }
+
 .footer-inner {
   max-width:1180px;
   margin:auto;
@@ -200,61 +234,98 @@ footer {
   flex-wrap:wrap;
 }
 
+/* REFERANSLARIMIZ KAYAN BANT */
+
+.references {
+  background:#F4F7FA;
+  padding:65px 24px;
+  overflow:hidden;
+}
+
+.references .section-head {
+  max-width:none;
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.references .eyebrow {
+  color:var(--highlight);
+  letter-spacing:2px;
+}
+
+.references h2 {
+  color:#163B5C;
+}
+
+.logo-slider {
+  overflow:hidden;
+  width:100%;
+}
+
+.logo-track {
+  display:flex;
+  align-items:center;
+  gap:35px;
+  width:max-content;
+  animation:logoScroll 25s linear infinite;
+}
+
+.logo-item {
+  width:180px;
+  height:95px;
+  flex-shrink:0;
+  background:white;
+  border:1px solid #DCE5EC;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#163B5C;
+  font-size:23px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+.logo-track:hover {
+  animation-play-state:paused;
+}
+
+@keyframes logoScroll {
+  from {transform:translateX(0)}
+  to {transform:translateX(-50%)}
+}
+
+/* YAZI RENKLERİ */
+
+.hero h1 {color:#D6DCE2}
+.hero p {color:#BCC6CF}
+.hero .eyebrow {color:var(--highlight)}
+
+.service .num {color:var(--highlight)}
+
+.about h2 {color:#163B5C}
+.about p {color:#526B80}
+.about .eyebrow {color:var(--highlight)}
+
+#contact h2,
+#contact h3 {color:#163B5C}
+
+#contact p {color:#526B80}
+#contact .eyebrow {color:var(--highlight)}
+
+#contact .contact-box {
+  background:#F4F7FA;
+  border-color:#D5E0E8;
+}
+
 @media(max-width:800px) {
   .navlinks {gap:12px}
   .navlinks a {display:none}
   .grid {grid-template-columns:1fr}
   .about-grid,.contact-grid {grid-template-columns:1fr}
   .hero {min-height:570px}
+  .logo-item {width:145px;height:80px;font-size:19px}
 }
-  /* Ana sayfa yazı renkleri */
-.hero h1 {
-  color: #D6DCE2;
-}
-
-.hero p {
-  color: #BCC6CF;
-}
-
-.hero .eyebrow {
-  color: var(--highlight);
-}
-
-.service .num {
-  color: var(--highlight);
-}
-
-  /* Hakkımızda bölümü yazı renkleri */
-.about h2 {
-  color: #163B5C;
-}
-
-.about p {
-  color: #526B80;
-}
-
-.about .eyebrow {
-  color: var(--highlight);
-}
-  /* İletişim bölümü yazı renkleri */
-#contact h2,
-#contact h3 {
-  color: #163B5C;
-}
-
-#contact p {
-  color: #526B80;
-}
-
-#contact .eyebrow {
-  color: var(--highlight);
-}
-
-#contact .contact-box {
-  background: #F4F7FA;
-  border-color: #D5E0E8;
-}
-  
 </style>
 </head>
 
@@ -266,13 +337,13 @@ footer {
   <img src="logo.png" alt="Yıldız Turbo Logo">
 </a>
 
-  <div class="navlinks">
-    <a href="#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
-    <a href="#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
-    <a href="#services" data-tr="Hizmetlerimiz" data-en="Services">Hizmetlerimiz</a>
-    <a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
-    <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
-  </div>
+<div class="navlinks">
+  <a href="#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+  <a href="#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
+  <a href="#services" data-tr="Hizmetlerimiz" data-en="Services">Hizmetlerimiz</a>
+  <a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
+  <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
+</div>
 </nav>
 </header>
 
@@ -280,6 +351,7 @@ footer {
 
 <section class="hero" id="home">
 <div class="hero-inner">
+
   <div class="eyebrow"
   data-tr="DENİZCİLİK • MÜHENDİSLİK • TEKNİK SERVİS"
   data-en="MARINE • ENGINEERING • TECHNICAL SERVICE">
@@ -303,6 +375,7 @@ footer {
   data-en="GET IN TOUCH">
   BİZİMLE İLETİŞİME GEÇİN
   </a>
+
 </div>
 </section>
 
@@ -334,73 +407,52 @@ footer {
     Amacımız, teknik ihtiyaçlara doğru çözümler sunarak ekipmanların güvenilir ve verimli çalışmasına katkıda bulunmaktır.
     </p>
   </div>
-  
-.references {
-  background: #F4F7FA;
-  padding: 65px 0;
-  overflow: hidden;
-}
-
-.references .section-heading {
-  text-align: center;
-  margin-bottom: 35px;
-}
-
-.references .eyebrow {
-  color: #B85C5C;
-  letter-spacing: 2px;
-}
-
-.references h2 {
-  color: #163B5C;
-}
-
-.logo-slider {
-  overflow: hidden;
-  width: 100%;
-}
-
-.logo-track {
-  display: flex;
-  align-items: center;
-  gap: 35px;
-  width: max-content;
-  animation: logoScroll 25s linear infinite;
-}
-
-.logo-item {
-  width: 180px;
-  height: 95px;
-  flex-shrink: 0;
-  background: white;
-  border: 1px solid #DCE5EC;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #163B5C;
-  font-size: 23px;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-.logo-track:hover {
-  animation-play-state: paused;
-}
-
-@keyframes logoScroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
 
 </div>
 </section>
 
+<!-- REFERANSLARIMIZ -->
+<section class="references" id="references">
+<div class="container">
+
+  <div class="section-head">
+    <div class="eyebrow"
+    data-tr="REFERANSLARIMIZ"
+    data-en="OUR REFERENCES">
+    REFERANSLARIMIZ
+    </div>
+
+    <h2
+    data-tr="Birlikte Çalıştığımız Markalar"
+    data-en="Brands We Work With">
+    Birlikte Çalıştığımız Markalar
+    </h2>
+  </div>
+
+  <div class="logo-slider">
+    <div class="logo-track">
+
+      <div class="logo-item">MAN</div>
+      <div class="logo-item">WÄRTSILÄ</div>
+      <div class="logo-item">ABB</div>
+      <div class="logo-item">MITSUBISHI</div>
+      <div class="logo-item">KAWASAKI</div>
+      <div class="logo-item">YANMAR</div>
+
+      <div class="logo-item">MAN</div>
+      <div class="logo-item">WÄRTSILÄ</div>
+      <div class="logo-item">ABB</div>
+      <div class="logo-item">MITSUBISHI</div>
+      <div class="logo-item">KAWASAKI</div>
+      <div class="logo-item">YANMAR</div>
+
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- HİZMETLERİMİZ -->
 <section id="services">
 <div class="container">
 
@@ -485,8 +537,8 @@ footer {
 
     <div class="contact-box">
       <h3>Yıldız Turbo Bakım Onarım</h3>
-      <p>Email: info@yildizturbocharging.com </p>
-      <p>Phone: +90 530 575 79 </p>
+      <p>Email: info@yildizturbocharging.com</p>
+      <p>Phone: +90 530 575 79</p>
       <p>Web: yildizturbocharging.com</p>
     </div>
 
@@ -545,3 +597,4 @@ document.getElementById("year").textContent =
 
 </body>
 </html>
+
