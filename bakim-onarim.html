@@ -1,0 +1,569 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yıldız Turbo Bakım Onarım - Marine Turbocharger Maintenance and Repair Services.">
+<title>Bakım ve Onarım | Yıldız Turbo</title>
+
+<style>
+:root {
+  --bg:#0B1724;
+  --panel:#172B3E;
+  --text:#F3F6FA;
+  --muted:#AAB8C6;
+  --accent:#7896AD;
+  --highlight:#B85C5C;
+  --line:#304457;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {scroll-behavior:smooth}
+
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:#ffffffee;
+  border-bottom:1px solid #DCE4EA;
+  backdrop-filter:blur(12px);
+}
+
+nav {
+  max-width:1180px;
+  margin:auto;
+  padding:18px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo img {
+  width:165px;
+  height:70px;
+  object-fit:contain;
+  display:block;
+}
+
+.navlinks {
+  display:flex;
+  align-items:center;
+  gap:25px;
+  font-size:14px;
+  color:#26384A;
+}
+
+.navlinks a:hover {color:var(--highlight)}
+
+.lang {
+  border:1px solid var(--accent);
+  background:transparent;
+  color:#26384A;
+  padding:8px 13px;
+  border-radius:4px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.hero {
+  min-height:440px;
+  display:flex;
+  align-items:center;
+  background:
+  linear-gradient(90deg,#102D47ed 5%,#163B5Caa 65%,#163B5C30),
+  url('https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2000&q=85') center/cover;
+}
+
+.hero-inner {
+  max-width:1180px;
+  width:100%;
+  margin:auto;
+  padding:85px 24px;
+}
+
+.eyebrow {
+  color:var(--highlight);
+  font-size:13px;
+  letter-spacing:3px;
+  font-weight:bold;
+  text-transform:uppercase;
+}
+
+h1 {
+  font-size:clamp(38px,5vw,64px);
+  line-height:1.1;
+  max-width:800px;
+  margin:20px 0;
+  color:#F3F6FA;
+}
+
+.hero p {
+  max-width:650px;
+  color:#D0D9E2;
+  font-size:18px;
+}
+
+.btn {
+  display:inline-block;
+  margin-top:25px;
+  background:var(--highlight);
+  color:#FFFFFF;
+  padding:14px 24px;
+  font-weight:bold;
+  border-radius:3px;
+  transition:.25s;
+}
+
+.btn:hover {
+  background:#963F43;
+}
+
+.container {
+  max-width:1180px;
+  margin:auto;
+}
+
+section {
+  padding:85px 24px;
+}
+
+.intro {
+  background:#EAF1F6;
+  color:#163B5C;
+}
+
+.intro-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+
+.intro h2 {
+  font-size:clamp(28px,4vw,42px);
+  line-height:1.2;
+  margin:12px 0 22px;
+  color:#163B5C;
+}
+
+.intro p {
+  color:#526B80;
+  margin-bottom:15px;
+}
+
+.intro-image {
+  min-height:360px;
+  background:
+  linear-gradient(0deg,#080e1840,#080e1820),
+  url('https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1100&q=85') center/cover;
+  border:1px solid #D5E0E8;
+}
+
+.services {
+  background:#0D1C2B;
+}
+
+.section-head {
+  max-width:750px;
+  margin-bottom:40px;
+}
+
+.section-head h2 {
+  font-size:clamp(28px,4vw,42px);
+  margin:12px 0;
+  color:#F3F6FA;
+}
+
+.section-head p {
+  color:#B7C4D0;
+}
+
+.detail-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:24px;
+}
+
+.detail-card {
+  background:#172B3E;
+  border:1px solid #30475B;
+  padding:32px;
+  min-height:190px;
+  transition:.25s;
+}
+
+.detail-card:hover {
+  transform:translateY(-4px);
+  border-color:var(--highlight);
+  background:#1D354A;
+}
+
+.detail-card .number {
+  color:#C47A7A;
+  font-size:13px;
+  letter-spacing:2px;
+  font-weight:bold;
+}
+
+.detail-card h3 {
+  color:#F3F6FA;
+  font-size:21px;
+  margin:15px 0 10px;
+}
+
+.detail-card p {
+  color:#B7C4D0;
+  font-size:15px;
+}
+
+.approach {
+  background:#F4F7FA;
+  color:#163B5C;
+}
+
+.approach h2 {
+  font-size:clamp(28px,4vw,40px);
+  margin:12px 0 20px;
+}
+
+.approach p {
+  color:#526B80;
+  max-width:850px;
+}
+
+.contact {
+  background:#EAF1F6;
+  color:#163B5C;
+  text-align:center;
+}
+
+.contact h2 {
+  font-size:clamp(28px,4vw,42px);
+  margin:12px 0;
+}
+
+.contact p {
+  color:#526B80;
+  max-width:650px;
+  margin:auto;
+}
+
+footer {
+  background:#08131F;
+  border-top:1px solid #26394B;
+  padding:28px 24px;
+  color:#AAB8C6;
+  font-size:13px;
+}
+
+.footer-inner {
+  max-width:1180px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+@media(max-width:800px) {
+  .navlinks {gap:12px}
+  .navlinks a {display:none}
+  .intro-grid {grid-template-columns:1fr}
+  .detail-grid {grid-template-columns:1fr}
+  .hero {min-height:400px}
+  .intro-image {min-height:260px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+
+<a class="logo" href="index.html">
+  <img src="logo.png" alt="Yıldız Turbo Logo">
+</a>
+
+<div class="navlinks">
+  <a href="index.html#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+  <a href="index.html#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
+  <a href="index.html#services" data-tr="Hizmetlerimiz" data-en="Services">Hizmetlerimiz</a>
+  <a href="index.html#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
+  <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
+</div>
+
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="hero-inner">
+
+  <div class="eyebrow"
+  data-tr="YILDIZ TURBO • BAKIM VE ONARIM"
+  data-en="YILDIZ TURBO • MAINTENANCE & REPAIR">
+  YILDIZ TURBO • BAKIM VE ONARIM
+  </div>
+
+  <h1
+  data-tr="Turboşarj Bakım ve Onarım Hizmetleri"
+  data-en="Turbocharger Maintenance & Repair Services">
+  Turboşarj Bakım ve Onarım Hizmetleri
+  </h1>
+
+  <p
+  data-tr="Gemi turboşarj sistemleri için teknik inceleme, bakım, onarım ve revizyon çözümleri sunuyoruz."
+  data-en="We provide technical inspection, maintenance, repair and overhaul solutions for marine turbocharger systems.">
+  Gemi turboşarj sistemleri için teknik inceleme, bakım, onarım ve revizyon çözümleri sunuyoruz.
+  </p>
+
+  <a class="btn" href="index.html#contact"
+  data-tr="BİZİMLE İLETİŞİME GEÇİN"
+  data-en="GET IN TOUCH">
+  BİZİMLE İLETİŞİME GEÇİN
+  </a>
+
+</div>
+</section>
+
+<!-- INTRO -->
+
+<section class="intro">
+<div class="container intro-grid">
+
+  <div>
+    <div class="eyebrow"
+    data-tr="BAKIM VE ONARIM"
+    data-en="MAINTENANCE & REPAIR">
+    BAKIM VE ONARIM
+    </div>
+
+    <h2
+    data-tr="Güvenilir performans için profesyonel servis."
+    data-en="Professional service for reliable performance.">
+    Güvenilir performans için profesyonel servis.
+    </h2>
+
+    <p
+    data-tr="Yıldız Turbo Bakım Onarım olarak denizcilik sektöründe kullanılan turboşarj sistemlerinin bakım ve onarım ihtiyaçlarına yönelik teknik hizmetler sunuyoruz."
+    data-en="Yıldız Turbo Maintenance & Repair provides technical services for the maintenance and repair needs of turbocharger systems used in the marine industry.">
+    Yıldız Turbo Bakım Onarım olarak denizcilik sektöründe kullanılan turboşarj sistemlerinin bakım ve onarım ihtiyaçlarına yönelik teknik hizmetler sunuyoruz.
+    </p>
+
+    <p
+    data-tr="Her ekipmanın mevcut durumu ve teknik ihtiyaçları değerlendirilerek uygun servis kapsamı belirlenir."
+    data-en="The appropriate service scope is determined by assessing the condition and technical requirements of each unit.">
+    Her ekipmanın mevcut durumu ve teknik ihtiyaçları değerlendirilerek uygun servis kapsamı belirlenir.
+    </p>
+  </div>
+
+  <div class="intro-image"></div>
+
+</div>
+</section>
+
+<!-- SERVICE DETAILS -->
+
+<section class="services">
+<div class="container">
+
+  <div class="section-head">
+    <div class="eyebrow"
+    data-tr="SERVİS KAPSAMIMIZ"
+    data-en="OUR SERVICE SCOPE">
+    SERVİS KAPSAMIMIZ
+    </div>
+
+    <h2
+    data-tr="Bakım ve onarım süreçlerimiz"
+    data-en="Our maintenance and repair processes">
+    Bakım ve onarım süreçlerimiz
+    </h2>
+
+    <p
+    data-tr="Turboşarj ekipmanlarının ihtiyaçlarına göre gerçekleştirilen başlıca teknik işlemler."
+    data-en="Main technical operations carried out according to the requirements of turbocharger equipment.">
+    Turboşarj ekipmanlarının ihtiyaçlarına göre gerçekleştirilen başlıca teknik işlemler.
+    </p>
+  </div>
+
+  <div class="detail-grid">
+
+    <div class="detail-card">
+      <div class="number">01 / INSPECTION</div>
+      <h3 data-tr="Teknik İnceleme" data-en="Technical Inspection">Teknik İnceleme</h3>
+      <p
+      data-tr="Turboşarj bileşenlerinin genel durumunun kontrol edilmesi ve tespit edilen bulguların değerlendirilmesi."
+      data-en="Assessment of the general condition of turbocharger components and evaluation of inspection findings.">
+      Turboşarj bileşenlerinin genel durumunun kontrol edilmesi ve tespit edilen bulguların değerlendirilmesi.
+      </p>
+    </div>
+
+    <div class="detail-card">
+      <div class="number">02 / MAINTENANCE</div>
+      <h3 data-tr="Periyodik Bakım" data-en="Routine Maintenance">Periyodik Bakım</h3>
+      <p
+      data-tr="Ekipmanların çalışma koşullarına ve teknik gerekliliklerine uygun bakım işlemlerinin gerçekleştirilmesi."
+      data-en="Carrying out maintenance operations in accordance with equipment operating conditions and technical requirements.">
+      Ekipmanların çalışma koşullarına ve teknik gerekliliklerine uygun bakım işlemlerinin gerçekleştirilmesi.
+      </p>
+    </div>
+
+    <div class="detail-card">
+      <div class="number">03 / CLEANING</div>
+      <h3 data-tr="Temizlik ve Kontrol" data-en="Cleaning & Inspection">Temizlik ve Kontrol</h3>
+      <p
+      data-tr="Turboşarj parçalarının temizlenmesi ve aşınma, kirlenme veya hasar açısından kontrol edilmesi."
+      data-en="Cleaning turbocharger components and checking for wear, contamination or damage.">
+      Turboşarj parçalarının temizlenmesi ve aşınma, kirlenme veya hasar açısından kontrol edilmesi.
+      </p>
+    </div>
+
+    <div class="detail-card">
+      <div class="number">04 / REPAIR</div>
+      <h3 data-tr="Parça Onarımı" data-en="Component Repair">Parça Onarımı</h3>
+      <p
+      data-tr="Teknik değerlendirme sonucunda onarımı uygun görülen parçalar üzerinde gerekli işlemlerin yapılması."
+      data-en="Performing the necessary work on components considered suitable for repair following technical assessment.">
+      Teknik değerlendirme sonucunda onarımı uygun görülen parçalar üzerinde gerekli işlemlerin yapılması.
+      </p>
+    </div>
+
+    <div class="detail-card">
+      <div class="number">05 / OVERHAUL</div>
+      <h3 data-tr="Atölye Revizyonu" data-en="Workshop Overhaul">Atölye Revizyonu</h3>
+      <p
+      data-tr="Turboşarjın kapsamlı kontrol, bakım ve gerekli onarım işlemlerinin atölye ortamında gerçekleştirilmesi."
+      data-en="Comprehensive inspection, maintenance and necessary repair work carried out in the workshop.">
+      Turboşarjın kapsamlı kontrol, bakım ve gerekli onarım işlemlerinin atölye ortamında gerçekleştirilmesi.
+      </p>
+    </div>
+
+    <div class="detail-card">
+      <div class="number">06 / ASSEMBLY</div>
+      <h3 data-tr="Montaj ve Son Kontroller" data-en="Assembly & Final Checks">Montaj ve Son Kontroller</h3>
+      <p
+      data-tr="İş kapsamına bağlı olarak montaj işlemleri ve gerekli son kontrollerin gerçekleştirilmesi."
+      data-en="Carrying out assembly operations and required final checks according to the agreed scope of work.">
+      İş kapsamına bağlı olarak montaj işlemleri ve gerekli son kontrollerin gerçekleştirilmesi.
+      </p>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- APPROACH -->
+
+<section class="approach">
+<div class="container">
+
+  <div class="eyebrow"
+  data-tr="ÇALIŞMA YAKLAŞIMIMIZ"
+  data-en="OUR APPROACH">
+  ÇALIŞMA YAKLAŞIMIMIZ
+  </div>
+
+  <h2
+  data-tr="Her ekipmana, ihtiyacına uygun teknik yaklaşım."
+  data-en="A technical approach tailored to every unit.">
+  Her ekipmana, ihtiyacına uygun teknik yaklaşım.
+  </h2>
+
+  <p
+  data-tr="Bakım ve onarım süreçlerinde önceliğimiz, ekipmanın mevcut durumunu doğru değerlendirmek ve belirlenen servis kapsamı doğrultusunda uygun teknik çözümleri sunmaktır. İlave işlem veya parça ihtiyaçları inceleme sonuçlarına göre ayrıca değerlendirilir."
+  data-en="Our priority during maintenance and repair is to accurately assess the condition of the equipment and provide suitable technical solutions within the agreed service scope. Additional work or spare part requirements are evaluated separately according to inspection findings.">
+  Bakım ve onarım süreçlerinde önceliğimiz, ekipmanın mevcut durumunu doğru değerlendirmek ve belirlenen servis kapsamı doğrultusunda uygun teknik çözümleri sunmaktır. İlave işlem veya parça ihtiyaçları inceleme sonuçlarına göre ayrıca değerlendirilir.
+  </p>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+<div class="container">
+
+  <div class="eyebrow"
+  data-tr="BİZİMLE İLETİŞİME GEÇİN"
+  data-en="CONTACT US">
+  BİZİMLE İLETİŞİME GEÇİN
+  </div>
+
+  <h2
+  data-tr="Servis talebiniz mi var?"
+  data-en="Need maintenance or repair service?">
+  Servis talebiniz mi var?
+  </h2>
+
+  <p
+  data-tr="Turboşarj bakım ve onarım ihtiyaçlarınız için bizimle iletişime geçebilir, teknik taleplerinizi ve servis kapsamınızı paylaşabilirsiniz."
+  data-en="Contact us for your turbocharger maintenance and repair needs and share your technical requirements and service scope.">
+  Turboşarj bakım ve onarım ihtiyaçlarınız için bizimle iletişime geçebilir, teknik taleplerinizi ve servis kapsamınızı paylaşabilirsiniz.
+  </p>
+
+  <a class="btn" href="mailto:info@yildizturbocharging.com"
+  data-tr="E-POSTA GÖNDER"
+  data-en="SEND EMAIL">
+  E-POSTA GÖNDER
+  </a>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="footer-inner">
+  <span>© <span id="year"></span> Yıldız Turbo Bakım Onarım</span>
+  <span data-tr="Tüm hakları saklıdır."
+  data-en="All rights reserved.">
+  Tüm hakları saklıdır.</span>
+</div>
+</footer>
+
+<script>
+let currentLang = "tr";
+
+function toggleLang() {
+  currentLang = currentLang === "tr" ? "en" : "tr";
+
+  document.documentElement.lang = currentLang;
+
+  document.querySelectorAll("[data-tr]").forEach(el => {
+    el.textContent = el.getAttribute("data-" + currentLang);
+  });
+
+  document.getElementById("langBtn").textContent =
+    currentLang === "tr" ? "EN" : "TR";
+}
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
