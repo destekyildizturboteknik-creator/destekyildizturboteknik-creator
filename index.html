@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -13,7 +12,8 @@
   --panel:#101b2a;
   --text:#f3f6fa;
   --muted:#aab6c6;
-  --accent:#d49a42;
+  --accent:#6F8FA8;
+  --highlight:#B85C5C;
   --line:#263447;
 }
 * {box-sizing:border-box;margin:0;padding:0}
@@ -49,11 +49,10 @@ nav {
 }
 
 .logo img {
-  width: 130px;
-  height: 55px;
+  width: 165px;
+  height: 70px;
   object-fit: contain;
   display: block;
-}
 }
 .logo span {color:var(--accent)}
 .navlinks {
@@ -61,7 +60,7 @@ nav {
   align-items:center;
   gap:25px;
   font-size:14px;
-  color:var(--muted);
+  color:#26384A;
 }
 .navlinks a:hover {color:var(--accent)}
 .lang {
@@ -207,20 +206,25 @@ footer {
   .about-grid,.contact-grid {grid-template-columns:1fr}
   .hero {min-height:570px}
 }
-  /* Ana sayfa yazı renkleri */
+
+/* Ana sayfa yazı renkleri */
 .hero h1 {
-  color: #FFFFFF;
+  color: #D6DCE2;
 }
 
 .hero p {
-  color: #EDF3F7;
+  color: #BCC6CF;
 }
 
 .hero .eyebrow {
-  color: #55C5D0;
+  color: var(--highlight);
 }
 
-  /* Hakkımızda bölümü yazı renkleri */
+.service .num {
+  color: var(--highlight);
+}
+
+/* Hakkımızda bölümü yazı renkleri */
 .about h2 {
   color: #163B5C;
 }
@@ -230,9 +234,10 @@ footer {
 }
 
 .about .eyebrow {
-  color: #1596A6;
+  color: var(--highlight);
 }
-  /* İletişim bölümü yazı renkleri */
+
+/* İletişim bölümü yazı renkleri */
 #contact h2,
 #contact h3 {
   color: #163B5C;
@@ -243,14 +248,14 @@ footer {
 }
 
 #contact .eyebrow {
-  color: #1596A6;
+  color: var(--highlight);
 }
 
 #contact .contact-box {
-  background: #FFFFFF;
-  border-color: #DCE5EC;
+  background: #F4F7FA;
+  border-color: #D5E0E8;
 }
-  
+
 </style>
 </head>
 
@@ -434,7 +439,7 @@ footer {
       İhtiyaçlarınızı ve teknik taleplerinizi bize e-posta yoluyla iletebilirsiniz.
       </p>
 
-      <a class="btn" href="mailto:YOUR-EMAIL@example.com"
+      <a class="btn" href="mailto:info@yildizturbocharging.com"
       data-tr="E-POSTA GÖNDER"
       data-en="SEND EMAIL">
       E-POSTA GÖNDER
