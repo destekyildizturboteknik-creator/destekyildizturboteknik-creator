@@ -334,6 +334,69 @@ footer {
     Amacımız, teknik ihtiyaçlara doğru çözümler sunarak ekipmanların güvenilir ve verimli çalışmasına katkıda bulunmaktır.
     </p>
   </div>
+  
+.references {
+  background: #F4F7FA;
+  padding: 65px 0;
+  overflow: hidden;
+}
+
+.references .section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.references .eyebrow {
+  color: #B85C5C;
+  letter-spacing: 2px;
+}
+
+.references h2 {
+  color: #163B5C;
+}
+
+.logo-slider {
+  overflow: hidden;
+  width: 100%;
+}
+
+.logo-track {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  width: max-content;
+  animation: logoScroll 25s linear infinite;
+}
+
+.logo-item {
+  width: 180px;
+  height: 95px;
+  flex-shrink: 0;
+  background: white;
+  border: 1px solid #DCE5EC;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #163B5C;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.logo-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes logoScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 
 </div>
 </section>
