@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teknik Destek | Yıldız Turbo Bakım Onarım</title>
+<meta name="description" content="Marine turbocharger technical support, troubleshooting and engineering assistance.">
+<style>
+:root{--navy:#102b45;--deep:#091827;--red:#B85C5C;--ink:#163B5C;--muted:#526B80;--pale:#F4F7FA;--line:#DCE5EC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:var(--ink);line-height:1.65}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#fffffff5;box-shadow:0 3px 18px #0c233514}
+nav{width:min(1240px,calc(100% - 44px));min-height:88px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo img{width:190px;height:76px;object-fit:contain}
+.navlinks{display:flex;align-items:center;gap:25px}
+.navlinks a{font-size:14px;font-weight:700;color:#18364f}
+.navlinks a:hover{color:var(--red)}
+.lang{padding:9px 13px;background:white;border:1px solid #cbd6df;font-weight:bold;cursor:pointer;color:var(--ink)}
+.menu-toggle{display:none;border:0;background:none;font-size:27px}
+.hero{min-height:430px;display:flex;align-items:center;background:linear-gradient(90deg,#071625f0,#0d2b43c9),url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=2000&q=85') center/cover;color:white;position:relative}
+.hero:after{content:"";position:absolute;right:8%;top:0;height:100%;width:5px;background:var(--red)}
+.hero-inner{width:min(1160px,calc(100% - 44px));margin:auto;padding:75px 0}
+.eyebrow,.tag{font-size:12px;letter-spacing:2px;font-weight:bold;color:var(--red);margin-bottom:14px}
+.hero .eyebrow{color:#e4a2a2}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.1;max-width:760px;margin-bottom:20px}
+.hero p{max-width:700px;color:#d9e2e9;font-size:17px}
+.btn{display:inline-block;margin-top:28px;background:var(--red);color:white;padding:14px 23px;font-size:12px;font-weight:bold;letter-spacing:1px;border:0;cursor:pointer}
+.btn:hover{background:#984747}
+section.content{padding:78px 0}
+h2{font-size:clamp(28px,3.5vw,40px);line-height:1.2;margin-bottom:18px}
+.intro{text-align:center;max-width:850px;margin:auto}
+.intro p,.description{color:var(--muted)}
+.features{background:var(--pale)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.card{background:white;border:1px solid var(--line);padding:30px;min-height:205px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#d5a1a1;box-shadow:0 15px 35px #09182716}
+.number{color:var(--red);font-weight:bold;font-size:12px;letter-spacing:1px;margin-bottom:16px}
+.card h3{font-size:19px;margin-bottom:10px}
+.card p{font-size:14px;color:var(--muted)}
+.process{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.process img{width:100%;height:350px;object-fit:cover}
+.process p{color:var(--muted);margin-bottom:15px}
+.cta{background:linear-gradient(135deg,#091827,#163b5c);color:white;text-align:center;padding:75px 20px}
+.cta h2{color:white}
+.cta p{color:#d0dbe4;max-width:700px;margin:auto}
+footer{background:#071522;color:#c4d0da;padding:27px 0;font-size:13px}
+.footer{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.footer a{color:white}
+@media(max-width:850px){.navlinks{gap:13px}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){
+nav{min-height:76px}.logo img{width:155px;height:65px}
+.menu-toggle{display:block}
+.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:20px;flex-direction:column;align-items:flex-start}
+.navlinks.open{display:flex}
+.hero{min-height:390px}.hero-inner{padding:60px 0}
+.grid,.process{grid-template-columns:1fr}
+section.content{padding:60px 0}
+.process img{height:260px}
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<a class="logo" href="index.html"><img src="logo.png" alt="Yıldız Turbo Bakım Onarım"></a>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+<div class="navlinks" id="navlinks">
+<a href="index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+<a href="index.html#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
+<a href="index.html#services" data-tr="Hizmetlerimiz" data-en="Services">Hizmetlerimiz</a>
+<a href="index.html#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
+<button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
+</div>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<div class="hero-inner">
+<div class="eyebrow" data-tr="DENİZCİLİK • MÜHENDİSLİK • TEKNİK DESTEK" data-en="MARINE • ENGINEERING • TECHNICAL SUPPORT">DENİZCİLİK • MÜHENDİSLİK • TEKNİK DESTEK</div>
+<h1 data-tr="Deniz Turboşarjları için Teknik Destek" data-en="Technical Support for Marine Turbochargers">Deniz Turboşarjları için Teknik Destek</h1>
+<p data-tr="Turboşarj sistemlerinin değerlendirilmesi, teknik sorunların incelenmesi ve bakım-onarım süreçlerine yönelik mühendislik desteği sunuyoruz." data-en="We provide engineering support for turbocharger system assessments, technical troubleshooting and maintenance and repair processes.">Turboşarj sistemlerinin değerlendirilmesi, teknik sorunların incelenmesi ve bakım-onarım süreçlerine yönelik mühendislik desteği sunuyoruz.</p>
+<a href="index.html#contact" class="btn" data-tr="TEKNİK DESTEK TALEP EDİN" data-en="REQUEST TECHNICAL SUPPORT">TEKNİK DESTEK TALEP EDİN</a>
+</div>
+</section>
+
+<section class="content">
+<div class="container intro">
+<div class="tag" data-tr="MÜHENDİSLİK VE DANIŞMANLIK" data-en="ENGINEERING & CONSULTANCY">MÜHENDİSLİK VE DANIŞMANLIK</div>
+<h2 data-tr="Teknik bilgi, doğru değerlendirme, güvenilir çözümler." data-en="Technical knowledge, accurate assessment, reliable solutions.">Teknik bilgi, doğru değerlendirme, güvenilir çözümler.</h2>
+<p data-tr="Deniz turboşarjları alanındaki teknik tecrübemizle müşterilerimizin bakım, onarım ve yedek parça süreçlerinde ihtiyaç duyduğu teknik değerlendirme ve danışmanlık desteğini sağlıyoruz." data-en="With our technical experience in marine turbochargers, we provide the assessment and consultancy support required throughout maintenance, repair and spare parts processes.">Deniz turboşarjları alanındaki teknik tecrübemizle müşterilerimizin bakım, onarım ve yedek parça süreçlerinde ihtiyaç duyduğu teknik değerlendirme ve danışmanlık desteğini sağlıyoruz.</p>
+</div>
+</section>
+
+<section class="content features">
+<div class="container">
+<div class="tag" data-tr="TEKNİK DESTEK ALANLARI" data-en="TECHNICAL SUPPORT AREAS">TEKNİK DESTEK ALANLARI</div>
+<h2 data-tr="Teknik destek hizmetlerimiz" data-en="Our technical support services">Teknik destek hizmetlerimiz</h2>
+<div class="grid">
+<div class="card"><div class="number">01 / TROUBLESHOOTING</div><h3 data-tr="Arıza Değerlendirmesi" data-en="Troubleshooting">Arıza Değerlendirmesi</h3><p data-tr="Turboşarj sistemlerinde bildirilen teknik sorunların değerlendirilmesi." data-en="Assessment of reported technical issues in turbocharger systems.">Turboşarj sistemlerinde bildirilen teknik sorunların değerlendirilmesi.</p></div>
+<div class="card"><div class="number">02 / TECHNICAL ANALYSIS</div><h3 data-tr="Teknik İnceleme" data-en="Technical Analysis">Teknik İnceleme</h3><p data-tr="Ekipman durumu ve servis ihtiyaçlarına yönelik teknik inceleme." data-en="Technical examination of equipment condition and service requirements.">Ekipman durumu ve servis ihtiyaçlarına yönelik teknik inceleme.</p></div>
+<div class="card"><div class="number">03 / MAINTENANCE</div><h3 data-tr="Bakım Danışmanlığı" data-en="Maintenance Consultancy">Bakım Danışmanlığı</h3><p data-tr="Bakım ve revizyon süreçlerine yönelik teknik bilgilendirme ve yönlendirme." data-en="Technical guidance and information for maintenance and overhaul processes.">Bakım ve revizyon süreçlerine yönelik teknik bilgilendirme ve yönlendirme.</p></div>
+<div class="card"><div class="number">04 / SPARE PARTS</div><h3 data-tr="Yedek Parça Desteği" data-en="Spare Parts Support">Yedek Parça Desteği</h3><p data-tr="İhtiyaç duyulan parçaların belirlenmesi ve tedarik sürecine teknik destek." data-en="Technical assistance in identifying required components and supporting their supply.">İhtiyaç duyulan parçaların belirlenmesi ve tedarik sürecine teknik destek.</p></div>
+<div class="card"><div class="number">05 / REPORTING</div><h3 data-tr="Teknik Raporlama" data-en="Technical Reporting">Teknik Raporlama</h3><p data-tr="İnceleme bulgularının ve servis değerlendirmelerinin raporlanması." data-en="Documentation of inspection findings and service assessments.">İnceleme bulgularının ve servis değerlendirmelerinin raporlanması.</p></div>
+<div class="card"><div class="number">06 / CONSULTANCY</div><h3 data-tr="Teknik Danışmanlık" data-en="Technical Consultancy">Teknik Danışmanlık</h3><p data-tr="Turboşarj bakım ve onarım ihtiyaçlarına yönelik teknik danışmanlık." data-en="Technical consultancy for turbocharger maintenance and repair requirements.">Turboşarj bakım ve onarım ihtiyaçlarına yönelik teknik danışmanlık.</p></div>
+</div>
+</div>
+</section>
+
+<section class="content">
+<div class="container process">
+<div>
+<div class="tag" data-tr="ÇÖZÜM ODAKLI YAKLAŞIM" data-en="SOLUTION-ORIENTED APPROACH">ÇÖZÜM ODAKLI YAKLAŞIM</div>
+<h2 data-tr="Her teknik soruna doğru yaklaşım." data-en="The right approach to every technical issue.">Her teknik soruna doğru yaklaşım.</h2>
+<p data-tr="Teknik destek taleplerinde turboşarj marka ve modeli, ekipmanın çalışma durumu ve karşılaşılan sorunun detayları birlikte değerlendirilir." data-en="Technical support requests are assessed based on turbocharger brand and model, equipment operating condition and details of the reported issue.">Teknik destek taleplerinde turboşarj marka ve modeli, ekipmanın çalışma durumu ve karşılaşılan sorunun detayları birlikte değerlendirilir.</p>
+<p data-tr="Amacımız, müşterilerimize ihtiyaçlarına uygun teknik bilgi ve çözüm alternatifleri sunarak bakım ve onarım süreçlerini desteklemektir." data-en="Our aim is to support maintenance and repair processes by providing technical information and suitable solution alternatives.">Amacımız, müşterilerimize ihtiyaçlarına uygun teknik bilgi ve çözüm alternatifleri sunarak bakım ve onarım süreçlerini desteklemektir.</p>
+</div>
+<img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=85" alt="Engineering technical work">
+</div>
+</section>
+
+<section class="cta">
+<div class="container">
+<div class="tag" data-tr="BİZE DANIŞIN" data-en="GET IN TOUCH">BİZE DANIŞIN</div>
+<h2 data-tr="Teknik bir sorunuz mu var?" data-en="Have a technical question?">Teknik bir sorunuz mu var?</h2>
+<p data-tr="Turboşarj marka ve modelini, karşılaştığınız sorunu ve teknik talebinizi bizimle paylaşın. Size yardımcı olmaktan memnuniyet duyarız." data-en="Share the turbocharger brand and model, the issue you are experiencing and your technical inquiry. We will be glad to assist you.">Turboşarj marka ve modelini, karşılaştığınız sorunu ve teknik talebinizi bizimle paylaşın. Size yardımcı olmaktan memnuniyet duyarız.</p>
+<a class="btn" href="index.html#contact" data-tr="İLETİŞİME GEÇİN" data-en="CONTACT US">İLETİŞİME GEÇİN</a>
+</div>
+</section>
+</main>
+
+<footer><div class="container footer"><span>© <span id="year"></span> Yıldız Turbo Bakım Onarım. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span></span><a href="index.html" data-tr="← Ana Sayfaya Dön" data-en="← Back to Home">← Ana Sayfaya Dön</a></div></footer>
+
+<script>
+let currentLang='tr';
+function toggleLang(){
+currentLang=currentLang==='tr'?'en':'tr';
+document.documentElement.lang=currentLang;
+document.querySelectorAll('[data-tr][data-en]').forEach(el=>el.textContent=el.dataset[currentLang]);
+document.getElementById('langBtn').textContent=currentLang==='tr'?'EN':'TR';
+}
+function toggleMenu(){document.getElementById('navlinks').classList.toggle('open')}
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
