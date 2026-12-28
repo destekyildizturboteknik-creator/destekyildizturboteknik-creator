@@ -71,6 +71,17 @@ nav {
 
 .navlinks a:hover {color:var(--highlight)}
 
+.menu-toggle {
+  display:none;
+  border:1px solid #DCE4EA;
+  background:#FFFFFF;
+  color:#26384A;
+  padding:7px 11px;
+  border-radius:4px;
+  font-size:22px;
+  cursor:pointer;
+}
+
 .lang {
   border:1px solid var(--accent);
   background:transparent;
@@ -348,6 +359,56 @@ section {padding:95px 24px}
   margin:8px 0;
 }
 
+.contact-box a.email-link {
+  color:#163B5C;
+  text-decoration:underline;
+  font-weight:bold;
+}
+
+.contact-form {
+  display:grid;
+  gap:12px;
+  margin-top:18px;
+}
+
+.contact-form label {
+  display:block;
+  color:#163B5C;
+  font-size:13px;
+  font-weight:bold;
+  margin-bottom:5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width:100%;
+  padding:11px 12px;
+  border:1px solid #D5E0E8;
+  border-radius:3px;
+  font:inherit;
+  font-size:14px;
+  color:#163B5C;
+  background:#FFFFFF;
+}
+
+.contact-form textarea {
+  min-height:105px;
+  resize:vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline:none;
+  border-color:var(--highlight);
+}
+
+.contact-form .btn {
+  border:0;
+  cursor:pointer;
+  justify-self:start;
+  margin-top:5px;
+}
+
 /* FOOTER */
 
 footer {
@@ -370,8 +431,27 @@ footer {
 /* MOBİL UYUMLULUK */
 
 @media(max-width:800px) {
-  .navlinks {gap:12px}
-  .navlinks a {display:none}
+  nav {position:relative}
+  .menu-toggle {display:block}
+
+  .navlinks {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    padding:18px 24px;
+    background:#FFFFFF;
+    border-top:1px solid #DCE4EA;
+    box-shadow:0 12px 20px #102D4718;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:17px;
+  }
+
+  .navlinks.open {display:flex}
+  .navlinks a {display:block}
+
   .grid {grid-template-columns:1fr}
   .about-grid,.contact-grid {grid-template-columns:1fr}
   .hero {min-height:570px}
@@ -385,17 +465,23 @@ footer {
 
 <header>
 <nav>
-<a class="logo" href="#">
-  <img src="logo.png" alt="Yıldız Turbo Logo">
+
+<a class="logo" href="#home">
+  <img src="logo.png" alt="Yıldız Turbo Bakım Onarım">
 </a>
 
-<div class="navlinks">
+<button class="menu-toggle" type="button"
+aria-label="Menüyü aç" aria-expanded="false"
+onclick="toggleMenu()">☰</button>
+
+<div class="navlinks" id="navlinks">
   <a href="#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
   <a href="#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
   <a href="#services" data-tr="Hizmetlerimiz" data-en="Services">Hizmetlerimiz</a>
   <a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
   <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
 </div>
+
 </nav>
 </header>
 
@@ -526,7 +612,6 @@ footer {
     </p>
   </div>
 
-  
 <div class="grid">
 
   <a class="service" href="bakim-onarim.html">
@@ -563,7 +648,6 @@ footer {
 
 </div>
 
-  </div>
 </div>
 </section>
 
@@ -594,7 +678,7 @@ footer {
 
     <div class="contact-box">
       <h3>Yıldız Turbo Bakım Onarım</h3>
-      <p>Email: info@yildizturbocharging.com</p>
+      <p>Email: <a class="email-link" href="mailto:info@yildizturbocharging.com">info@yildizturbocharging.com</a></p>
       <p>Phone: +90 530 575 79</p>
       <p>Web: yildizturbocharging.com</p>
     </div>
@@ -605,16 +689,36 @@ footer {
       Teklif ve Bilgi Talepleri</h3>
 
       <p
-      data-tr="İhtiyaçlarınızı ve teknik taleplerinizi bize e-posta yoluyla iletebilirsiniz."
-      data-en="You can send your requirements and technical inquiries to us by email.">
-      İhtiyaçlarınızı ve teknik taleplerinizi bize e-posta yoluyla iletebilirsiniz.
+      data-tr="Formu doldurarak servis, bakım veya yedek parça talebinizi bize iletebilirsiniz."
+      data-en="Fill in the form to send us your service, maintenance or spare parts inquiry.">
+      Formu doldurarak servis, bakım veya yedek parça talebinizi bize iletebilirsiniz.
       </p>
 
-      <a class="btn" href="mailto:info@yildizturbocharging.com"
-      data-tr="E-POSTA GÖNDER"
-      data-en="SEND EMAIL">
-      E-POSTA GÖNDER
-      </a>
+      <form class="contact-form" id="contactForm">
+
+        <div>
+          <label for="contactName" data-tr="Ad Soyad / Firma" data-en="Name / Company">Ad Soyad / Firma</label>
+          <input id="contactName" name="name" required>
+        </div>
+
+        <div>
+          <label for="contactEmail" data-tr="E-posta Adresiniz" data-en="Your Email">E-posta Adresiniz</label>
+          <input id="contactEmail" name="email" type="email" required>
+        </div>
+
+        <div>
+          <label for="contactSubject" data-tr="Konu" data-en="Subject">Konu</label>
+          <input id="contactSubject" name="subject" required>
+        </div>
+
+        <div>
+          <label for="contactMessage" data-tr="Mesajınız" data-en="Your Message">Mesajınız</label>
+          <textarea id="contactMessage" name="message" required></textarea>
+        </div>
+
+        <button class="btn" type="submit" data-tr="TALEBİ GÖNDER" data-en="SEND REQUEST">TALEBİ GÖNDER</button>
+
+      </form>
     </div>
 
   </div>
@@ -650,10 +754,43 @@ function toggleLang() {
     currentLang === "tr" ? "EN" : "TR";
 }
 
+function toggleMenu() {
+  const menu = document.getElementById("navlinks");
+  const button = document.querySelector(".menu-toggle");
+  const isOpen = menu.classList.toggle("open");
+  button.setAttribute("aria-expanded", isOpen ? "true" : "false");
+}
+
+document.querySelectorAll("#navlinks a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navlinks").classList.remove("open");
+    document.querySelector(".menu-toggle").setAttribute("aria-expanded", "false");
+  });
+});
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("contactName").value.trim();
+  const email = document.getElementById("contactEmail").value.trim();
+  const subject = document.getElementById("contactSubject").value.trim();
+  const message = document.getElementById("contactMessage").value.trim();
+
+  const body =
+    "Name / Company: " + name + "\n" +
+    "Email: " + email + "\n\n" +
+    "Message:\n" + message;
+
+  const mailto = "mailto:info@yildizturbocharging.com" +
+    "?subject=" + encodeURIComponent(subject) +
+    "&body=" + encodeURIComponent(body);
+
+  window.location.href = mailto;
+});
+
 document.getElementById("year").textContent =
   new Date().getFullYear();
 </script>
 
 </body>
 </html>
-
