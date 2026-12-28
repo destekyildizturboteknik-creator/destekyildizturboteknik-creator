@@ -71,14 +71,21 @@ nav {
 
 .navlinks a:hover {color:var(--highlight)}
 
+.header-actions {
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
 .menu-toggle {
   display:none;
-  border:1px solid #DCE4EA;
+  border:1px solid #D5E0E8;
   background:#FFFFFF;
-  color:#26384A;
-  padding:7px 11px;
+  color:#163B5C;
   border-radius:4px;
+  padding:7px 11px;
   font-size:22px;
+  line-height:1;
   cursor:pointer;
 }
 
@@ -198,7 +205,7 @@ section {padding:95px 24px}
   color:var(--highlight);
 }
 
-/* BİRLİKTE ÇALIŞTIĞIMIZ FİRMALAR */
+/* REFERANSLAR */
 
 .references {
   background:#F4F7FA;
@@ -260,7 +267,7 @@ section {padding:95px 24px}
   to {transform:translateX(-50%)}
 }
 
-/* HİZMETLERİMİZ */
+/* HİZMETLER */
 
 #services {
   background:#0D1C2B;
@@ -359,54 +366,40 @@ section {padding:95px 24px}
   margin:8px 0;
 }
 
-.contact-box a.email-link {
+.contact-box a:not(.btn) {
   color:#163B5C;
   text-decoration:underline;
-  font-weight:bold;
+  text-underline-offset:3px;
 }
 
-.contact-form {
-  display:grid;
-  gap:12px;
-  margin-top:18px;
-}
+/* HARİTA */
 
-.contact-form label {
-  display:block;
-  color:#163B5C;
-  font-size:13px;
-  font-weight:bold;
-  margin-bottom:5px;
-}
-
-.contact-form input,
-.contact-form textarea {
-  width:100%;
-  padding:11px 12px;
+.map-wrap {
+  margin-top:28px;
   border:1px solid #D5E0E8;
-  border-radius:3px;
-  font:inherit;
-  font-size:14px;
-  color:#163B5C;
+  border-radius:6px;
+  overflow:hidden;
   background:#FFFFFF;
 }
 
-.contact-form textarea {
-  min-height:105px;
-  resize:vertical;
-}
-
-.contact-form input:focus,
-.contact-form textarea:focus {
-  outline:none;
-  border-color:var(--highlight);
-}
-
-.contact-form .btn {
+.map-wrap iframe {
+  display:block;
+  width:100%;
+  height:340px;
   border:0;
-  cursor:pointer;
-  justify-self:start;
-  margin-top:5px;
+}
+
+.map-caption {
+  padding:12px 16px;
+  color:#163B5C;
+  font-size:14px;
+  background:#FFFFFF;
+}
+
+.map-caption a {
+  color:#963F43;
+  font-weight:bold;
+  text-decoration:underline;
 }
 
 /* FOOTER */
@@ -428,11 +421,28 @@ footer {
   flex-wrap:wrap;
 }
 
-/* MOBİL UYUMLULUK */
+/* MOBİL MENÜ */
 
 @media(max-width:800px) {
-  nav {position:relative}
-  .menu-toggle {display:block}
+
+  nav {
+    position:relative;
+    padding:10px 18px;
+    gap:10px;
+  }
+
+  .logo img {
+    width:145px;
+    height:60px;
+  }
+
+  .header-actions {
+    margin-left:auto;
+  }
+
+  .menu-toggle {
+    display:block;
+  }
 
   .navlinks {
     display:none;
@@ -440,23 +450,52 @@ footer {
     top:100%;
     left:0;
     right:0;
-    padding:18px 24px;
-    background:#FFFFFF;
-    border-top:1px solid #DCE4EA;
-    box-shadow:0 12px 20px #102D4718;
+    z-index:20;
     flex-direction:column;
-    align-items:flex-start;
-    gap:17px;
+    align-items:stretch;
+    gap:0;
+    padding:8px 18px 14px;
+    background:#FFFFFF;
+    border-top:1px solid #E1E8EE;
+    box-shadow:0 8px 18px rgba(10,25,40,.12);
   }
 
-  .navlinks.open {display:flex}
-  .navlinks a {display:block}
+  .navlinks.open {
+    display:flex;
+  }
 
-  .grid {grid-template-columns:1fr}
-  .about-grid,.contact-grid {grid-template-columns:1fr}
-  .hero {min-height:570px}
-  .logo-item {width:145px;height:80px;font-size:19px}
-  .references .eyebrow {font-size:19px}
+  .navlinks a {
+    display:block;
+    padding:12px 4px;
+    border-bottom:1px solid #EDF1F4;
+  }
+
+  .grid {
+    grid-template-columns:1fr;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns:1fr;
+  }
+
+  .hero {
+    min-height:570px;
+  }
+
+  .logo-item {
+    width:145px;
+    height:80px;
+    font-size:19px;
+  }
+
+  .references .eyebrow {
+    font-size:19px;
+  }
+
+  .map-wrap iframe {
+    height:300px;
+  }
 }
 </style>
 </head>
@@ -466,28 +505,28 @@ footer {
 <header>
 <nav>
 
-<a class="logo" href="#home">
-  <img src="logo.png" alt="Yıldız Turbo Bakım Onarım">
+<a class="logo" href="#">
+  <img src="logo.png" alt="Yıldız Turbo Logo">
 </a>
 
-<button class="menu-toggle" type="button"
-aria-label="Menüyü aç" aria-expanded="false"
-onclick="toggleMenu()">☰</button>
-
-<div class="navlinks" id="navlinks">
+<div class="navlinks" id="navLinks">
   <a href="#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
   <a href="#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
   <a href="#services" data-tr="Hizmetlerimiz" data-en="Services">Hizmetlerimiz</a>
   <a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
+</div>
+
+<div class="header-actions">
   <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
+  <button class="menu-toggle" id="menuToggle" type="button"
+  aria-label="Menüyü aç" aria-expanded="false"
+  onclick="toggleMenu()">☰</button>
 </div>
 
 </nav>
 </header>
 
 <main>
-
-<!-- ANA SAYFA -->
 
 <section class="hero" id="home">
 <div class="hero-inner">
@@ -678,7 +717,7 @@ onclick="toggleMenu()">☰</button>
 
     <div class="contact-box">
       <h3>Yıldız Turbo Bakım Onarım</h3>
-      <p>Email: <a class="email-link" href="mailto:info@yildizturbocharging.com">info@yildizturbocharging.com</a></p>
+      <p>Email: info@yildizturbocharging.com</p>
       <p>Phone: +90 530 575 79</p>
       <p>Web: yildizturbocharging.com</p>
     </div>
@@ -689,45 +728,54 @@ onclick="toggleMenu()">☰</button>
       Teklif ve Bilgi Talepleri</h3>
 
       <p
-      data-tr="Formu doldurarak servis, bakım veya yedek parça talebinizi bize iletebilirsiniz."
-      data-en="Fill in the form to send us your service, maintenance or spare parts inquiry.">
-      Formu doldurarak servis, bakım veya yedek parça talebinizi bize iletebilirsiniz.
+      data-tr="İhtiyaçlarınızı ve teknik taleplerinizi bize e-posta yoluyla iletebilirsiniz."
+      data-en="You can send your requirements and technical inquiries to us by email.">
+      İhtiyaçlarınızı ve teknik taleplerinizi bize e-posta yoluyla iletebilirsiniz.
       </p>
 
-      <form class="contact-form" id="contactForm">
-
-        <div>
-          <label for="contactName" data-tr="Ad Soyad / Firma" data-en="Name / Company">Ad Soyad / Firma</label>
-          <input id="contactName" name="name" required>
-        </div>
-
-        <div>
-          <label for="contactEmail" data-tr="E-posta Adresiniz" data-en="Your Email">E-posta Adresiniz</label>
-          <input id="contactEmail" name="email" type="email" required>
-        </div>
-
-        <div>
-          <label for="contactSubject" data-tr="Konu" data-en="Subject">Konu</label>
-          <input id="contactSubject" name="subject" required>
-        </div>
-
-        <div>
-          <label for="contactMessage" data-tr="Mesajınız" data-en="Your Message">Mesajınız</label>
-          <textarea id="contactMessage" name="message" required></textarea>
-        </div>
-
-        <button class="btn" type="submit" data-tr="TALEBİ GÖNDER" data-en="SEND REQUEST">TALEBİ GÖNDER</button>
-
-      </form>
+      <a class="btn" href="mailto:info@yildizturbocharging.com"
+      data-tr="E-POSTA GÖNDER"
+      data-en="SEND EMAIL">
+      E-POSTA GÖNDER
+      </a>
     </div>
 
   </div>
+
+  <!-- TUZLA KONUM HARİTASI -->
+
+  <div class="map-wrap">
+    <iframe
+      title="Yıldız Turbo Bakım Onarım konumu - Tuzla İstanbul"
+      src="https://www.google.com/maps?q=Y%C4%B1ld%C4%B1z%20Turbo%20Bak%C4%B1m%20ve%20Onar%C4%B1m%2C%20Evliya%20%C3%87elebi%20Mahallesi%2C%20E%C4%9Filmez%20Sokak%20No%3A6%2F7%2C%20Tuzla%2C%20%C4%B0stanbul&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen>
+    </iframe>
+
+    <div class="map-caption">
+      <span data-tr="Adres: " data-en="Address: ">Adres: </span>
+
+      <a href="https://www.google.com/maps/search/?api=1&query=Y%C4%B1ld%C4%B1z+Turbo+Bak%C4%B1m+ve+Onar%C4%B1m+Evliya+%C3%87elebi+E%C4%9Filmez+Sk+No%3A6%2F7+Tuzla+%C4%B0stanbul"
+      target="_blank" rel="noopener noreferrer">
+      Evliya Çelebi Mahallesi, Eğilmez Sokak No: 6/7, 34944 Tuzla / İstanbul
+      </a>
+
+      <span> · </span>
+
+      <a href="https://www.google.com/maps/search/?api=1&query=Y%C4%B1ld%C4%B1z+Turbo+Bak%C4%B1m+ve+Onar%C4%B1m+Evliya+%C3%87elebi+E%C4%9Filmez+Sk+No%3A6%2F7+Tuzla+%C4%B0stanbul"
+      target="_blank" rel="noopener noreferrer"
+      data-tr="Haritada Görüntüle"
+      data-en="View on Google Maps">
+      Haritada Görüntüle
+      </a>
+    </div>
+  </div>
+
 </div>
 </section>
 
 </main>
-
-<!-- FOOTER -->
 
 <footer>
 <div class="footer-inner">
@@ -743,7 +791,6 @@ let currentLang = "tr";
 
 function toggleLang() {
   currentLang = currentLang === "tr" ? "en" : "tr";
-
   document.documentElement.lang = currentLang;
 
   document.querySelectorAll("[data-tr]").forEach(el => {
@@ -755,37 +802,21 @@ function toggleLang() {
 }
 
 function toggleMenu() {
-  const menu = document.getElementById("navlinks");
-  const button = document.querySelector(".menu-toggle");
+  const menu = document.getElementById("navLinks");
+  const button = document.getElementById("menuToggle");
   const isOpen = menu.classList.toggle("open");
+
   button.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  button.setAttribute("aria-label", isOpen ? "Menüyü kapat" : "Menüyü aç");
+  button.textContent = isOpen ? "×" : "☰";
 }
 
-document.querySelectorAll("#navlinks a").forEach(link => {
+document.querySelectorAll("#navLinks a").forEach(link => {
   link.addEventListener("click", () => {
-    document.getElementById("navlinks").classList.remove("open");
-    document.querySelector(".menu-toggle").setAttribute("aria-expanded", "false");
+    document.getElementById("navLinks").classList.remove("open");
+    document.getElementById("menuToggle").setAttribute("aria-expanded", "false");
+    document.getElementById("menuToggle").textContent = "☰";
   });
-});
-
-document.getElementById("contactForm").addEventListener("submit", function(event) {
-  event.preventDefault();
-
-  const name = document.getElementById("contactName").value.trim();
-  const email = document.getElementById("contactEmail").value.trim();
-  const subject = document.getElementById("contactSubject").value.trim();
-  const message = document.getElementById("contactMessage").value.trim();
-
-  const body =
-    "Name / Company: " + name + "\n" +
-    "Email: " + email + "\n\n" +
-    "Message:\n" + message;
-
-  const mailto = "mailto:info@yildizturbocharging.com" +
-    "?subject=" + encodeURIComponent(subject) +
-    "&body=" + encodeURIComponent(body);
-
-  window.location.href = mailto;
 });
 
 document.getElementById("year").textContent =
